@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>memories</title>
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="marquee">
+    Welcome To My Personal Website ✨
+  </div>
+</div>
+
+<!-- Header -->
+<header>
+    <div class="logo">NM</div>
+
+<p>Memories </p>
+</header>
+
+<!-- Navigation -->
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="aboutme.html">About Me</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="family.html">Family</a></li>
+        <li><a href="memories.html">Memories</a></li>
+        <li><a href="hobbies.html">Hobbies</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+<section class="hero">
+    <div class="hero-text">
+        <p>My Precious Moments</p>
+        <h1>My Memories</h1>
+        <p class="desc">Beautiful moments that I will always cherish.</p>
+        <a href="contact.html" class="btn">Explore More</a>
+    </div>
+<div class="image-content">
+        <img src="moment.png" alt="Moment Images">
+    </div>
+</div>
+</div>
+</div>
+
+<!-- Categories -->
+<section class="categories">
+
+    <div class="box">MOMENTS</div>
+
+    <div class="box">PHOTOS</div>
+
+    <div class="box">VLOGS</div>
+
+    <div class="box">MEMORIES</div>
+</section>
+
+<!-- Slideshow -->
+<section class="gallery-section">
+    <div class="slider">
+        <div class="mySlides fade">
+            <img src="memo1.jpg" style="width:50%">
+        </div>
+        <div class="mySlides fade">
+            <img src="memo2.jpg" style="width:50%">
+        </div>
+        <div class="mySlides fade">
+            <img src="memo3.jpg" style="width:50%">
+        </div>
+        <div class="mySlides fade">
+            <img src="memo4.jpg" style="width:50%">
+        </div>
+        <div class="mySlides fade">
+            <img src="memo5.jpg" style="width:50%">
+        </div>
+        <div class="mySlides fade">
+            <img src="memo6.jpg" style="width:50%">
+        </div>
+        <div class="mySlides fade">
+            <img src="memo7.jpg" style="width:50%">
+        </div>
+        <div class="mySlides fade">
+            <img src="memo8.jpg" style="width:50%">
+        </div>
+        <div class="mySlides fade">
+            <img src="memo9.jpg" style="width:50%">
+        </div>
+        <div class="mySlides fade">
+            <img src="memo10.jpg" style="width:50%">
+        </div>
+        <div class="mySlides fade">
+            <img src="memo11.jpg" style="width:50%">
+        </div>
+        <div class="mySlides fade">
+            <img src="memo12.jpg" style="width:50%">
+        </div>
+        <div class="mySlides fade">
+            <img src="memo13.jpg" style="width:50%">
+        </div>
+        <div class="mySlides fade">
+            <img src="memo14.jpg" style="width:50%">
+        </div>
+        <div class="mySlides fade">
+            <img src="memo15.jpg" style="width:50%">
+        </div>
+      
+        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+    </div>
+    
+    <div style="text-align:center; padding: 10px;">
+        <span class="dot" onclick="currentSlide(1)"></span> 
+        <span class="dot" onclick="currentSlide(2)"></span> 
+    </div>
+</section>
+<!-- Slideshow -->
+<script>
+    let slideIndex = 1;
+    showSlides(slideIndex);
+
+    // Fungsi untuk butang kiri/kanan
+    function plusSlides(n) {
+        showSlides(slideIndex += n);
+    }
+
+    // Fungsi untuk titik
+    function currentSlide(n) {
+        showSlides(slideIndex = n);
+    }
+
+    function showSlides(n) {
+        let i;
+        let slides = document.getElementsByClassName("mySlides");
+        let dots = document.getElementsByClassName("dot");
+        if (n > slides.length) {slideIndex = 1}    
+        if (n < 1) {slideIndex = slides.length}
+        for (i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";  
+        }
+        for (i = 0; i < dots.length; i++) {
+            dots[i].className = dots[i].className.replace(" active", "");
+        }
+        slides[slideIndex-1].style.display = "block";  
+        dots[slideIndex-1].className += " active";
+    }
+</script>
+</div>
+</section>
+
+<!-- Footer -->
+<div class="footer-container">
+            <div class="footer-content">
+                <p>&copy; 2026 Nashrah Mardhiyah. All Rights Reserved.</p>             
+                <p><a href="#top" class="top-link">Back to Top ^</a></p>
+            </div>
+        </div>
+</body>
+</html>
